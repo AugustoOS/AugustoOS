@@ -58,13 +58,6 @@ Now I'm channelling that embedded background into what I enjoy most: **running A
 - 🇺🇸 Presented at **Formula SAE International** (USA, 2023)
 - 💻 Competed in the **SBC Programming Marathon** representing CEFET-MG (2024)
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AugustoOS&show_icons=true&hide_border=true&count_private=true&theme=tokyonight" alt="Augusto's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AugustoOS&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
 ### 🌐 Languages
 
 🇧🇷 Portuguese (native) · 🇺🇸 English (fluent) · 🇪🇸 Spanish (intermediate) · 🇫🇷 French (basic)
